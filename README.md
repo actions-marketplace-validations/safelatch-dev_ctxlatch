@@ -153,4 +153,6 @@ See [COMPARISONS.md](COMPARISONS.md) for trade-offs and guidance on pairing CtxL
 
 ## Security & License
 
+Listed on the [Glama MCP Directory](https://glama.ai/mcp/servers/safelatch-dev/ctxlatch) (inspect tools or test online with MCP Inspector) and the Official MCP Registry (`io.github.safelatch-dev/ctxlatch`).
+
 See [SECURITY.md](SECURITY.md) for the threat model, supply-chain guarantees, and vulnerability reporting. Released under the [MIT License](LICENSE).

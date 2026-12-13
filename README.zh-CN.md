@@ -120,4 +120,6 @@ CtxLatch 坚持 **0 运行时依赖**、**0 网络请求**，且默认体检、M
 
 ## 安全与开源协议
 
+已收录于 [Glama MCP Directory](https://glama.ai/mcp/servers/safelatch-dev/ctxlatch) 与 Official MCP Registry（`io.github.safelatch-dev/ctxlatch`）。
+
 威胁模型与供应链说明见 [SECURITY.md](SECURITY.md)。本项目基于 [MIT License](LICENSE) 开源。
